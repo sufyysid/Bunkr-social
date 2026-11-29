@@ -105,7 +105,8 @@
       ],
       "caption": "Simple pricing. No memberships. No surprises.\n\nBay 1 (right-handed): $10.99/hr from 12 AM to 10 AM, $19.99/hr from 10 AM to 12 AM.\nBays 2 & 3 (auto-tee, lefty or righty): $15.99/hr from 12 AM to 10 AM, $24.99/hr from 10 AM to 12 AM.\n\nThe whole bay is yours, so bring the crew and split it. Tap the link in bio to book your time.\n\n#TheBunkr #NewmarketOntario #IndoorGolf #ThingsToDoNewmarket #YorkRegion",
       "check_prices": true,
-      "content_from": 11
+      "content_from": 11,
+      "status": "held_unverified_rates"
     },
     {
       "post": 14,
@@ -131,17 +132,6 @@
       ],
       "caption": "Everything you wanted to ask before your first visit. ➡️\n\nOpen 24/7. Book online. The whole room is yours. Lefties welcome in Bays 2 and 3. Find us at 619 Steven Ct, Unit 5, Newmarket.\n\nAnything we missed? Ask in the comments and we'll answer. Tap the link in bio to book your time.\n\n#TheBunkr #NewmarketOntario #GolfSimulator #NewToGolf #YorkRegion",
       "content_from": 14
-    }
-  ],
-  "bank": [
-    {
-      "action": "create_image_post",
-      "image_urls": [
-        "https://raw.githubusercontent.com/sufyysid/bunkr-social/main/posts/bunkr-08.jpg"
-      ],
-      "caption": "Golf used to be 22 holes. Here's why it's 18.\n\nIn 1764, the Old Course at St Andrews cut its round from 22 holes to 18, and over time the rest of the golf world followed.\n\nRain, snow or 2 AM, your 18 is waiting in Newmarket. Tap the link in bio to book your time.\n\n#TheBunkr #NewmarketOntario #GolfSimulator #GolfHistory #StAndrews",
-      "status": "bank",
-      "bank_id": "bank-8"
     },
     {
       "action": "create_carousel_post",
@@ -155,8 +145,23 @@
         "https://raw.githubusercontent.com/sufyysid/bunkr-social/main/posts/bunkr-09-7.jpg"
       ],
       "caption": "The best golfers this spring are practising right now.\n\nFive winter goals worth chasing before the courses reopen. Our launch monitor tracks every one of them, so you'll know exactly when it's working.\n\nSave this for your next session. Tap the link in bio to book your time.\n\n#TheBunkr #NewmarketOntario #IndoorGolf #GolfTips #WinterGolf",
+      "status": "published",
+      "bank_id": "bank-9",
+      "post": "12a",
+      "at": "2026-11-29T11:00:00[America/Toronto]",
+      "media_id": "18129461413906929",
+      "note": "filled Nov 29 slot; pricing post held until rates confirmed"
+    }
+  ],
+  "bank": [
+    {
+      "action": "create_image_post",
+      "image_urls": [
+        "https://raw.githubusercontent.com/sufyysid/bunkr-social/main/posts/bunkr-08.jpg"
+      ],
+      "caption": "Golf used to be 22 holes. Here's why it's 18.\n\nIn 1764, the Old Course at St Andrews cut its round from 22 holes to 18, and over time the rest of the golf world followed.\n\nRain, snow or 2 AM, your 18 is waiting in Newmarket. Tap the link in bio to book your time.\n\n#TheBunkr #NewmarketOntario #GolfSimulator #GolfHistory #StAndrews",
       "status": "bank",
-      "bank_id": "bank-9"
+      "bank_id": "bank-8"
     },
     {
       "action": "create_image_post",
